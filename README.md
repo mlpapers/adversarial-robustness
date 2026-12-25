@@ -1,5 +1,7 @@
 # Adversarial Robustness
 
+A robustness claim depends on which inputs may change, how much they may change and what the evaluator knows. This review compares training objectives, empirical stress tests and guarantees for specified perturbations.
+
 ## Vulnerability, transfer and accuracy
 
 - **Adversarial examples and transfer** - Finds small image perturbations that induce misclassification and can transfer between networks trained on different data subsets. Transfer enables attacks without differentiating the target network. [Szegedy et al. 2014](<https://arxiv.org/abs/1312.6199> "Intriguing properties of neural networks; ICLR").
